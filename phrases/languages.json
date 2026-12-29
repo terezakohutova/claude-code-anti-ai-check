@@ -1,0 +1,11 @@
+{
+  "en": ["the", "and", "is", "of", "to", "with", "this", "it", "we", "you", "for", "are", "that", "our", "your", "from", "have", "has", "was", "were", "not", "will", "can", "they", "their", "by", "an", "be", "or", "as", "at", "who", "which", "when", "a", "in", "i", "on", "so", "no", "if", "but", "do"],
+  "cs": ["se", "jsou", "nebo", "když", "není", "který", "která", "které", "kteří", "může", "také", "jsme", "jsem", "co", "jak", "pro", "aby", "při", "před", "ve", "že", "už", "až", "nás", "vás", "než", "jste", "byl", "byla", "bylo", "ze", "nebyl", "bude", "od", "a", "je", "na", "v", "s", "z", "k", "o", "i", "to", "za", "po"],
+  "sk": ["sa", "sú", "alebo", "keď", "nie", "ktorý", "ktorá", "ktoré", "ktorí", "môže", "tiež", "sme", "som", "čo", "ako", "pre", "pri", "pred", "vo", "že", "už", "až", "nás", "vás", "než", "ste", "bol", "bola", "bolo", "zo", "nebol", "bude", "od", "aj", "a", "je", "na", "v", "s", "z", "k", "o", "i", "to", "za", "po"],
+  "pl": ["się", "są", "lub", "kiedy", "nie", "który", "która", "które", "może", "także", "jest", "jestem", "co", "jak", "dla", "przy", "przed", "we", "że", "już", "był", "była", "było", "ze", "będzie", "od", "oraz", "a", "i", "w", "na", "z", "o", "to", "za", "po"],
+  "de": ["der", "die", "das", "und", "ist", "nicht", "ein", "eine", "mit", "für", "auf", "wir", "sie", "zu", "den", "dem", "von", "sind", "auch", "oder", "bei", "aus", "wird", "haben", "ihr", "im", "in", "es", "an", "ich", "so"],
+  "nl": ["de", "het", "een", "en", "van", "is", "niet", "met", "voor", "op", "wij", "ze", "dat", "zijn", "ook", "of", "bij", "uit", "wordt", "hebben", "je", "aan", "te", "we", "naar", "in", "er", "wat"],
+  "fr": ["le", "la", "les", "et", "est", "pas", "un", "une", "avec", "pour", "sur", "nous", "vous", "des", "du", "sont", "aussi", "ou", "dans", "qui", "que", "au", "ce", "cette", "de", "a", "en"],
+  "es": ["el", "la", "los", "las", "y", "es", "un", "una", "con", "para", "en", "por", "del", "que", "se", "su", "son", "como", "pero", "más", "está", "de", "a", "o"],
+  "it": ["il", "la", "gli", "e", "è", "un", "una", "con", "per", "di", "del", "della", "che", "si", "sono", "anche", "ma", "più", "nel", "dei", "non", "a", "i", "o", "in"]
+}

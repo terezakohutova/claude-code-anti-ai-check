@@ -1,0 +1,7 @@
+Hi [First name],
+
+thanks for bringing your bike in. It is ready to collect from Mill Lane until six.
+
+The service came to {{price}} and we changed both brake pads. TODO: add the invoice link.
+
+Harbour Lane Bikes

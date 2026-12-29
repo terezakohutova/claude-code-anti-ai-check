@@ -1,0 +1,39 @@
+claude-code-anti-ai-check
+Copyright (c) 2026 Tereza Kohutová
+
+This repository is released under the MIT License (see LICENSE), except as noted here.
+
+1. impeccable
+   https://github.com/pbakaus/impeccable
+   Copyright 2025 Paul Bakaus
+   Licensed under the Apache License, Version 2.0 (LICENSES/Apache-2.0-impeccable.txt)
+   .claude/skills/anti-ai-design/SKILL.md contains rules adapted from this project.
+   Changes: selected, shortened and reworded, merged with other sources.
+
+2. Phrase lists and text patterns
+   phrases/en.json, phrases/cs.json and the reading list in .claude/agents/anti-ai.md draw on
+   these projects, all under the MIT License (text in LICENSES/MIT-third-party.txt):
+   - blader/humanizer, https://github.com/blader/humanizer, Copyright (c) 2025 Siqi Chen
+   - hardikpandya/stop-slop, https://github.com/hardikpandya/stop-slop,
+     Copyright (c) 2025 Hardik Pandya
+   - nowork-ai/anti-ai-slop-cz, https://github.com/nowork-ai/anti-ai-slop-cz,
+     Copyright (c) 2026 Filip Dřímalka, adapted (according to its LICENSE)
+     from jalaalrd/anti-ai-slop-writing, MIT
+   - katerina-svi/katerinas-humanizer-cz, https://github.com/katerina-svi/katerinas-humanizer-cz,
+     Copyright (c) 2026 Kateřina Švidrnochová, portions adapted from blader/humanizer
+   - thatmike1/humanizer-cz, https://github.com/thatmike1/humanizer-cz,
+     Copyright (c) 2026 Michal Pšenčík, Adam Boudjemaa, Filip Dřímalka
+   - phuryn/work-humanizer, https://github.com/phuryn/work-humanizer, Copyright (c) 2026 Pawel Huryn
+
+3. Visual tells: background reading, restated in our own words
+   - referodesign/refero_skill (MIT), https://github.com/referodesign/refero_skill, Copyright (c) 2026 Refero
+   - Laith0003/ux-skill (MIT), https://github.com/Laith0003/ux-skill,
+     Copyright (c) 2026 Laith Aljunaidy
+   - Capital and Compute, "How to Fix AI Slop in Web Design", https://capitalandcompute.net/md/fix-ai-slop-design.md
+   - Mika Reyes, "How to fix AI looking graphic design and posters",
+     https://mikareyes.com/ai/how-to-fix-ai-looking-graphic-design-and-posters
+   - Pimp my Type, "AI design has no soul", https://pimpmytype.com/?p=23896
+
+4. Ideas only, no text copied
+   - Wikipedia, "Signs of AI writing", https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing
+     (CC BY-SA 4.0)

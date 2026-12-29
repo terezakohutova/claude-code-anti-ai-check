@@ -1,0 +1,43 @@
+{
+  "fail": [
+    ["úvodní vata", "\\bv dnešní (?:uspěchané|hektické|digitální|moderní|rychlé|rychle se měnící) (?:době|světě)\\b"],
+    ["kontrastní reframe", "\\bnejde (?:jen|pouze|jenom) o {gap}{1,80}?(?:,? ale\\b|{sep}jde o\\b)"],
+    ["kontrastní reframe", "\\bnení to (?:jen|jenom|pouze) {gap}{1,80}?{sep}(?:je|ale) to\\b"],
+    ["řada fragmentů", "\\bbez výmluv\\. bez {gap}{1,25}\\."],
+    ["řada fragmentů", "{start}tečka\\."],
+    ["zbytek chatbota", "\\bjako (?:jazykový model|ai|umělá inteligence),? (?:nemohu|nemůžu|nemám|nedokážu)\\b"],
+    ["otázka s odpovědí", "{start}(?:výsledek|upřímně|to nejlepší)\\?"],
+    ["rozjezd", "\\bpojďme se (?:ponořit|podívat)\\b"],
+    ["rozjezd", "\\bstojí za zmínku\\b"],
+    ["rozjezd", "\\ba právě tady přichází\\b"],
+    ["prázdný závěr", "\\bsečteno a podtrženo\\b"],
+    ["povinná otázka", "\\ba co vy\\?"],
+    ["falešné prozření", "\\botevřelo mi to oči\\b"],
+    ["falešné prozření", "\\bpravda je taková:"],
+    ["falešné prozření", "\\bnalijme si čistého vína|\\bnalít čistého vína\\b"],
+    ["zbytek chatbota", "\\bskvělá otázka!"],
+    ["zbytek chatbota", "\\bdoufám, že (?:vám )?to pomůže\\b"]
+  ],
+  "warn": [
+    ["rozjezd", "\\bv tomto článku se (?:podíváme|dozvíte)\\b"],
+    ["úvodní vata", "\\bv dnešní (?:době|světě)\\b"],
+    ["zbytek chatbota", "\\bdejte (?:mi )?vědět, (?:kdybyste chtěli|pokud chcete)\\b"],
+    ["neživý podmět", "\\b(?:data|čísla) nám (?:říkají|ukazují|napovídají)\\b"],
+    ["výčet, co to není", "\\bnení to {gap}{1,40}\\. (?:není|ani) {gap}{1,40}\\."],
+    ["rozjezd", "\\bje důležité (?:poznamenat|zmínit|si uvědomit)\\b"],
+    ["polemika s nikým", "\\bmožná si myslíte\\b"],
+    ["vágní autorita", "\\b(?:odborníci|experti) se shodují\\b"],
+    ["nafouknutý význam", "\\bklíčov\\w+ milník\\w*\\b"],
+    ["nafouknutý význam", "\\bmění pravidla hry\\b"],
+    ["nafouknutý význam", "\\bna další (?:úroveň|level)\\b"],
+    ["kalk", "\\bdává to smysl\\b"],
+    ["kalk", "\\bna denní bázi\\b"],
+    ["kalk", "\\badresovat problém\\w*\\b"],
+    ["kalk", "\\bje to o tom\\b"],
+    ["knižnost", "\\b(?:jenž|taktéž|nikoliv|je nutno|za účelem)\\b"],
+    ["kontrastní reframe", "\\bnení to {gap}{1,60}?{sep}je to\\b"],
+    ["řada fragmentů", "\\bbez {gap}{1,25}\\. bez {gap}{1,25}\\."],
+    ["prázdný závěr", "{start}závěrem\\b"]
+  ],
+  "cluster": ["\\bklíčov\\w+", "\\bzásadn\\w+", "\\bkomplexn\\w+", "\\brobustn\\w+", "\\befektivn\\w+", "\\bdynamick\\w+", "\\binovativn\\w+", "\\bunikátn\\w+", "\\bjedinečn\\w+", "\\bprůlomov\\w+", "\\bšpičkov\\w+", "\\bbezešv\\w+", "\\bholistick\\w+", "\\bpřidan\\w+ hodnot\\w+", "\\bsynergi\\w+", "\\bnicméně\\b", "\\bkromě toho\\b", "\\bv neposlední řadě\\b"]
+}
